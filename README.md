@@ -70,6 +70,7 @@ Whether you're building prospecting workflows, generating local business leads, 
 |------|-------------|-----|---------|
 | CoreClaw | Production-ready Google Maps scraper and Web Data APIs supporting Google Maps, LinkedIn, YouTube, Instagram, Amazon, Facebook and more. | ✅ | [https://coreclaw.com](https://www.coreclaw.com/?utm_source=github&utm_medium=cpc&utm_campaign=L7&utm_term=&utm_id=L7) |
 | Outscraper | Extract Google Maps businesses, reviews, emails, websites and contacts. | ✅ | https://outscraper.com |
+| GMapsScraper AI | AI-powered Google Maps scraper with Chrome extension, REST API and MCP server. | ✅ | https://gmapsscraper.io |
 | Apify Google Maps Scraper | Google Maps Actor running on Apify. | ✅ | https://apify.com/store |
 | Google Places API | Official Google Places API. | ✅ | https://developers.google.com/maps |
 | Bright Data | Enterprise Google Maps datasets and scraping platform. | ✅ | https://brightdata.com |

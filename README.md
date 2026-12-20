@@ -94,6 +94,7 @@ Whether you're building prospecting workflows, generating local business leads, 
 |------|-------------|---------|
 | Apollo | B2B sales intelligence and contact database. | https://apollo.io |
 | Hunter | Find professional email addresses. | https://hunter.io |
+| Leadsets | B2B contact and company data API and remote MCP server for AI agents: people and company search, enrichment and email verification. | https://www.leadsets.ai |
 | Snov.io | Email finder, verifier and outreach platform. | https://snov.io |
 | Clay | AI-powered lead enrichment platform. | https://clay.com |
 | Dropcontact | GDPR-friendly contact enrichment. | https://dropcontact.com |

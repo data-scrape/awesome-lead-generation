@@ -156,6 +156,7 @@ Whether you're building prospecting workflows, generating local business leads, 
 | Salesforce | Enterprise CRM platform. | https://salesforce.com |
 | Close | CRM for sales teams. | https://close.com |
 | Pipedrive | Pipeline-focused CRM. | https://pipedrive.com |
+| ReMynd | macOS desktop app that gives your computer local photographic memory for you and your AI agents, including searchable context from focused windows and calls via local audio transcription, stored on your computer by default. Useful for sales and go-to-market workflows. | https://remyndai.com |
 
 ---
 

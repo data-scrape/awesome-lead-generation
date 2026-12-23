@@ -118,6 +118,7 @@ Whether you're building prospecting workflows, generating local business leads, 
 |------|-------------|---------|
 | ZoomInfo | Enterprise sales intelligence platform. | https://zoominfo.com |
 | Apollo | Prospecting and outbound sales. | https://apollo.io |
+| Autotouch AI | AI-first B2B sales engagement platform with Research Tables, 5-provider email/mobile waterfall enrichment, multichannel sequences (email, LinkedIn, 6-line parallel dialer), and hosted MCP. | https://www.autotouch.ai |
 | Cognism | Global B2B contact database. | https://cognism.com |
 | Lusha | Sales prospecting platform. | https://lusha.com |
 | RocketReach | Contact lookup platform. | https://rocketreach.co |

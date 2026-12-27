@@ -109,6 +109,7 @@ Whether you're building prospecting workflows, generating local business leads, 
 | TexAu | Sales automation and LinkedIn workflows. | https://texau.com |
 | Apify | LinkedIn scraping Actors. | https://apify.com |
 | Bright Data | Enterprise LinkedIn datasets. | https://brightdata.com |
+| LinkedCamp | LinkedIn and email outreach software for B2B lead generation agencies. | https://www.linkedcamp.com |
 
 ---
 
